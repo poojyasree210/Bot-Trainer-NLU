@@ -1,0 +1,1100 @@
+[
+  {
+    "text": "Schedule the final exam for Data Structures on 25th March.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 30, "end": 45, "label": "SUBJECT" },
+      { "start": 49, "end": 60, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the new assignment for Operating Systems tonight.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 34, "end": 52, "label": "SUBJECT" },
+      { "start": 53, "end": 60, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Enter marks for Rahul Sharma in the Physics midterm.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 17, "end": 29, "label": "PERSON" },
+      { "start": 37, "end": 44, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Create the timetable for the Computer Science department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 32, "end": 50, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule tomorrow’s Algorithms class to next Monday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 20, "end": 30, "label": "SUBJECT" },
+      { "start": 41, "end": 52, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule the quiz for CSE101 at 10 AM.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 24, "end": 30, "label": "COURSE" },
+      { "start": 34, "end": 39, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Upload assignment 3 for Linear Algebra in the portal.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 28, "end": 41, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give marks to Ananya Gupta for her Chemistry presentation.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 27, "label": "PERSON" },
+      { "start": 42, "end": 51, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Create a new timetable for room 204 lab sessions.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 29, "end": 32, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Please reschedule the Mechanics lecture to next Friday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 21, "end": 30, "label": "SUBJECT" },
+      { "start": 39, "end": 50, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Plan the exam for Artificial Intelligence this Thursday.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 20, "end": 43, "label": "SUBJECT" },
+      { "start": 44, "end": 57, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the assignment for the Finance department.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 31, "end": 48, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Award marks for Rohan Sen in the Biology practical exam.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 18, "end": 27, "label": "PERSON" },
+      { "start": 35, "end": 42, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare a timetable for the Mechanical Engineering department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 29, "end": 56, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Shift the Computer Networks class to room 310.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 10, "end": 29, "label": "SUBJECT" },
+      { "start": 43, "end": 46, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Schedule the semester-end exam for Database Management Systems.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 39, "end": 69, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload today's assignment for Microprocessors.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 30, "end": 45, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Enter marks for Neha Patil in the English viva.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 17, "end": 27, "label": "PERSON" },
+      { "start": 35, "end": 42, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Form a new timetable for afternoon lab sessions.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Please reschedule tomorrow’s lecture on Thermodynamics.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 45, "end": 60, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Fix the exam date for CSE202 next week.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 23, "end": 29, "label": "COURSE" },
+      { "start": 30, "end": 39, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment for the HR department students.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 27, "end": 40, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Add marks for Pooja Nair in the Mathematics quiz.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 25, "label": "PERSON" },
+      { "start": 33, "end": 44, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare a timetable for the 1st year batch.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the Data Mining lecture to 4 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 14, "end": 25, "label": "SUBJECT" },
+      { "start": 35, "end": 39, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Schedule an internal exam for Embedded Systems next month.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 31, "end": 47, "label": "SUBJECT" },
+      { "start": 48, "end": 59, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the lab assignment for Digital Logic.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 33, "end": 46, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give marks to Krish Malhotra for the Geography project.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 29, "label": "PERSON" },
+      { "start": 38, "end": 47, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Draft the new timetable for evening classes.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the morning lecture on Environmental Science.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 36, "end": 58, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Schedule a makeup exam for Machine Learning next Friday.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 29, "end": 45, "label": "SUBJECT" },
+      { "start": 46, "end": 57, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment 2 for Computer Networks by tonight.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 28, "end": 45, "label": "SUBJECT" },
+      { "start": 49, "end": 56, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Update marks for Aditi Rao in the Psychology midterm.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 18, "end": 27, "label": "PERSON" },
+      { "start": 36, "end": 46, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Create the timetable for the Civil Engineering department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 32, "end": 56, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule today’s Robotics lecture to next Tuesday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 18, "end": 26, "label": "SUBJECT" },
+      { "start": 36, "end": 48, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule the oral exam for CSE303 at 11 AM.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 27, "end": 33, "label": "COURSE" },
+      { "start": 37, "end": 42, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Upload the new assignment for Statistical Methods.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 34, "end": 53, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Enter marks for Nikhil Sharma in the Economics final.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 17, "end": 30, "label": "PERSON" },
+      { "start": 38, "end": 47, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Form a detailed timetable for the Arts department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 35, "end": 48, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Please reschedule the Chemistry lab to 2 PM tomorrow.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 32, "label": "SUBJECT" },
+      { "start": 36, "end": 40, "label": "TIME" },
+      { "start": 41, "end": 49, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule the mini exam for Software Engineering.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 29, "end": 49, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload assignment files for the Marketing department.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 34, "end": 52, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Add internal marks for Sahil Mehta in Political Science.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 24, "end": 34, "label": "PERSON" },
+      { "start": 38, "end": 54, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare a weekly timetable for junior batch classes.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Shift the Fluid Mechanics seminar to room 112.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 10, "end": 25, "label": "SUBJECT" },
+      { "start": 39, "end": 42, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Schedule the re-exam for CSE501 next Wednesday.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 25, "end": 31, "label": "COURSE" },
+      { "start": 32, "end": 45, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment 4 for Corporate Finance.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 28, "end": 44, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give marks for Priya Menon in the Sociology assessment.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 15, "end": 26, "label": "PERSON" },
+      { "start": 34, "end": 43, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Draft the timetable for electrical lab hours.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the afternoon lecture on Geology.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 36, "end": 43, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Schedule an extra exam for Cryptography this month.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 27, "end": 39, "label": "SUBJECT" },
+      { "start": 40, "end": 50, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the group assignment for Human Resources.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 36, "end": 52, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Update marks for Akash Verma in the French oral test.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 17, "end": 28, "label": "PERSON" },
+      { "start": 36, "end": 42, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare a detailed timetable for the lab rotations.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the morning Math class to 3 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 22, "end": 26, "label": "SUBJECT" },
+      { "start": 35, "end": 39, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Set the exam schedule for Environmental Policy.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 28, "end": 49, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload assignment details for the Business department.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 37, "end": 55, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Give marks to Harshit Das for the History project.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 25, "label": "PERSON" },
+      { "start": 34, "end": 41, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Make a timetable for the advanced robotics lab.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the Computer Architecture class to next week.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 14, "end": 36, "label": "SUBJECT" },
+      { "start": 40, "end": 50, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule the remedial exam for Data Structures next Monday.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 32, "end": 47, "label": "SUBJECT" },
+      { "start": 48, "end": 59, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment 5 for Microbiology by 6 PM.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 28, "end": 41, "label": "SUBJECT" },
+      { "start": 45, "end": 49, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Record marks for Tanvi Kapoor in Business Ethics.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 17, "end": 29, "label": "PERSON" },
+      { "start": 33, "end": 48, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Create a timetable structure for the Architecture department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 39, "end": 60, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the afternoon Physics class to Friday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 30, "label": "SUBJECT" },
+      { "start": 41, "end": 47, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule an open-book exam for CSE402 next month.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 33, "end": 39, "label": "COURSE" },
+      { "start": 40, "end": 50, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the project assignment for Aeronautical Engineering.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 36, "end": 63, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Enter updated marks for Rhea Nair in Linear Algebra.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 24, "end": 33, "label": "PERSON" },
+      { "start": 37, "end": 50, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Draft a monthly timetable for semester 2 classes.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the Statistics lab to room 214 this evening.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 14, "end": 24, "label": "SUBJECT" },
+      { "start": 31, "end": 34, "label": "ROOM" },
+      { "start": 35, "end": 48, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Schedule the semester exam for Operating Systems.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 34, "end": 51, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload assignment instructions for Biotechnology.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 39, "end": 52, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give marks to Rahul Dev for the Botany lab test.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 23, "label": "PERSON" },
+      { "start": 32, "end": 38, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare and publish the weekly timetable for seniors.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the early morning Sociology class.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 31, "end": 40, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Schedule an additional exam for CSE202 tomorrow.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 33, "end": 39, "label": "COURSE" },
+      { "start": 40, "end": 48, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload detailed assignment files for Journalism.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 40, "end": 50, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Record participation marks for Vinay Patil in History.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 29, "end": 40, "label": "PERSON" },
+      { "start": 44, "end": 51, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare a classroom-wise timetable for all batches.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Shift the Economics lecture to room 318 today.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 10, "end": 19, "label": "SUBJECT" },
+      { "start": 34, "end": 37, "label": "ROOM" },
+      { "start": 38, "end": 43, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule a short quiz exam for Compiler Design.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 34, "end": 48, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload material for the Genetics assignment.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 28, "end": 36, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Update marks for Shruti Iyer in Calculus.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 17, "end": 28, "label": "PERSON" },
+      { "start": 32, "end": 40, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Create a combined timetable for theory and lab sessions.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the morning English class to 1 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 30, "label": "SUBJECT" },
+      { "start": 40, "end": 44, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Plan the final exam for Artificial Intelligence.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 23, "end": 46, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload assignment drafts for the Philosophy department.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 36, "end": 56, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Give scores to Devanshi Rai for the Geography project.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 26, "label": "PERSON" },
+      { "start": 35, "end": 44, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Set up a timetable for the newly formed AI batch.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the afternoon Zoology lab to next Thursday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 30, "label": "SUBJECT" },
+      { "start": 40, "end": 53, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule the mid-semester exam for Quantum Mechanics.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 36, "end": 52, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload the weekly assignment for Civil Engineering.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 36, "end": 53, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Record attendance-based marks for Aryan Mishra in Chemistry.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 33, "end": 45, "label": "PERSON" },
+      { "start": 49, "end": 58, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Design the monthly timetable for the Economics department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 39, "end": 59, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the morning Botany class to room 212 tomorrow.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 29, "label": "SUBJECT" },
+      { "start": 41, "end": 44, "label": "ROOM" },
+      { "start": 45, "end": 53, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule a quick online exam for Digital Logic.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 36, "end": 49, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload revised assignment notes for Mechanical Engineering.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 42, "end": 63, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Enter practical marks for Shreya Das in Biology.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 25, "end": 35, "label": "PERSON" },
+      { "start": 39, "end": 46, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare a revised timetable for the first-year classes.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the algebra lecture to room 122 at 2 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 14, "end": 21, "label": "SUBJECT" },
+      { "start": 35, "end": 38, "label": "ROOM" },
+      { "start": 42, "end": 46, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Set the retest date for CSE501 next Wednesday.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 23, "end": 29, "label": "COURSE" },
+      { "start": 30, "end": 43, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment solutions for Environmental Science.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 35, "end": 55, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give marks to Nisha Varma for Astronomy test.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 25, "label": "PERSON" },
+      { "start": 30, "end": 39, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Draft the detailed timetable for the Commerce department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 37, "end": 55, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the evening Sociology lecture.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 32, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Schedule the internal exam for Thermodynamics.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 33, "end": 47, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload assignment guidelines for Clinical Psychology.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 39, "end": 58, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Add performance marks for Aditi Shetty in Statistics.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 26, "end": 38, "label": "PERSON" },
+      { "start": 42, "end": 52, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Create a combined timetable for all lab sessions.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Shift the Geography lecture to next Friday at 3 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 10, "end": 19, "label": "SUBJECT" },
+      { "start": 29, "end": 40, "label": "DATE" },
+      { "start": 44, "end": 48, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Schedule a surprise exam for Microeconomics.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 31, "end": 45, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload final assignment files for Geology.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 36, "end": 43, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Update internal marks for Manoj Pillai in Sociology.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 24, "end": 37, "label": "PERSON" },
+      { "start": 41, "end": 50, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Design a subject-wise timetable for all divisions.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the afternoon French class to room 208.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 29, "label": "SUBJECT" },
+      { "start": 41, "end": 44, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Schedule an aptitude test exam for CSE305 tomorrow.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 38, "end": 44, "label": "COURSE" },
+      { "start": 45, "end": 53, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment references for Data Science.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 36, "end": 47, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give marks to Pooja Shelar for the Humanities project.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 27, "label": "PERSON" },
+      { "start": 36, "end": 46, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare the annual timetable for the Science department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 37, "end": 54, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Move the Biotechnology lab to room 118 after lunch.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 9, "end": 22, "label": "SUBJECT" },
+      { "start": 33, "end": 36, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Schedule the supplementary exam for Applied Physics.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 38, "end": 53, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload the new assignment questions for Zoology.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 43, "end": 50, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Submit updated project marks for Rahul Sinha in Economics.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 29, "end": 40, "label": "PERSON" },
+      { "start": 44, "end": 53, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Generate the weekly timetable for the Humanities department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 40, "end": 59, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the late evening Chemistry lecture to Friday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 28, "end": 37, "label": "SUBJECT" },
+      { "start": 47, "end": 53, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule the proficiency test exam for MAC302 next Monday.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 40, "end": 46, "label": "COURSE" },
+      { "start": 47, "end": 58, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment instructions for Pharmacology.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 36, "end": 48, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Provide average marks for Diya Bhatt in Literature.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 26, "end": 35, "label": "PERSON" },
+      { "start": 39, "end": 49, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Plan the academic timetable for next semester.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 31, "end": 45, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Reschedule the Computer Networks workshop to room 318.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 14, "end": 32, "label": "SUBJECT" },
+      { "start": 46, "end": 49, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Schedule an oral exam for Psychology tomorrow.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 29, "end": 39, "label": "SUBJECT" },
+      { "start": 40, "end": 48, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the revised assignment document for Metallurgy.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 44, "end": 54, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Enter viva marks for Viraj Nair in Political Science.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 20, "end": 30, "label": "PERSON" },
+      { "start": 34, "end": 51, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Create a consolidated timetable for the engineering batches.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 42, "end": 62, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the afternoon Botany practical to Tuesday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 29, "label": "SUBJECT" },
+      { "start": 44, "end": 51, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule a retake exam for SOC204 this Saturday.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 29, "end": 35, "label": "COURSE" },
+      { "start": 36, "end": 49, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment summaries for Organic Chemistry.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 36, "end": 53, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Add project marks for Kavya Menon in Microbiology.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 20, "end": 31, "label": "PERSON" },
+      { "start": 35, "end": 47, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Build a morning-to-evening timetable for final-year classes.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the Applied Mathematics workshop to room 405.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 14, "end": 32, "label": "SUBJECT" },
+      { "start": 46, "end": 49, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Schedule an aptitude-based exam for FIN302 next Thursday.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 39, "end": 45, "label": "COURSE" },
+      { "start": 46, "end": 59, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment drafts for Computer Architecture.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 33, "end": 54, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Submit improvement marks for Lohith Rao in Law.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 28, "end": 38, "label": "PERSON" },
+      { "start": 42, "end": 45, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Prepare a structured timetable for oral assessments.",
+    "intent": "create_timetable",
+    "entities": []
+  },
+  {
+    "text": "Reschedule the differential equations lecture to Monday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 14, "end": 37, "label": "SUBJECT" },
+      { "start": 41, "end": 47, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Schedule the semester exam for Artificial Intelligence.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 33, "end": 56, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Upload assignment remarks for Engineering Graphics.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 33, "end": 53, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Update theory marks for Tanvi Raghav in Ethics.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 22, "end": 34, "label": "PERSON" },
+      { "start": 38, "end": 44, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Set a revised timetable for lab evaluations this week.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 42, "end": 51, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Reschedule the late-night Robotics class to room 510.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 22, "end": 30, "label": "SUBJECT" },
+      { "start": 42, "end": 45, "label": "ROOM" }
+    ]
+  }
+]

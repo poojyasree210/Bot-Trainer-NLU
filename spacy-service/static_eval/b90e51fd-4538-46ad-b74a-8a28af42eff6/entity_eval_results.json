@@ -1,0 +1,16 @@
+{
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "correct": 0,
+  "total": 65,
+  "true_counts": {
+    "SUBJECT": 31,
+    "DATE": 15,
+    "PERSON": 5,
+    "ROOM": 4,
+    "DEPARTMENT": 5,
+    "TIME": 5
+  },
+  "pred_counts": {}
+}

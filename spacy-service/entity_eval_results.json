@@ -1,0 +1,1064 @@
+[
+  {
+    "text": "Transfer 40 dollars to my cousin",
+    "true_entities": [
+      {
+        "start": 9,
+        "end": 20,
+        "label": "MONEY"
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "label": "PERSON"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "MONEY",
+        "value": "40 dollars"
+      }
+    ]
+  },
+  {
+    "text": "Book a doctor appointment for tomorrow",
+    "true_entities": [
+      {
+        "start": 31,
+        "end": 39,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "tomorrow"
+      }
+    ]
+  },
+  {
+    "text": "Get me a chocolate shake from Burger King",
+    "true_entities": [
+      {
+        "start": 10,
+        "end": 25,
+        "label": "PRODUCT"
+      },
+      {
+        "start": 31,
+        "end": 42,
+        "label": "ORG"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "ORG",
+        "value": "Burger King"
+      }
+    ]
+  },
+  {
+    "text": "Pay maintenance charge of 2000 rupees",
+    "true_entities": [
+      {
+        "start": 27,
+        "end": 40,
+        "label": "MONEY"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "2000"
+      }
+    ]
+  },
+  {
+    "text": "Show me the syllabus for B.Com",
+    "true_entities": [
+      {
+        "start": 27,
+        "end": 31,
+        "label": "COURSE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "B.Com"
+      }
+    ]
+  },
+  {
+    "text": "Book my vaccination appointment",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "I want to consult with Dr. Anita today",
+    "true_entities": [
+      {
+        "start": 25,
+        "end": 33,
+        "label": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "PERSON",
+        "value": "Anita"
+      },
+      {
+        "entity": "DATE",
+        "value": "today"
+      }
+    ]
+  },
+  {
+    "text": "Book a bus to Trichy",
+    "true_entities": [
+      {
+        "start": 16,
+        "end": 22,
+        "label": "GPE"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "When is New Year?",
+    "true_entities": [
+      {
+        "start": 9,
+        "end": 17,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "EVENT",
+        "value": "New Year"
+      }
+    ]
+  },
+  {
+    "text": "Schedule my health checkup this Sunday",
+    "true_entities": [
+      {
+        "start": 29,
+        "end": 40,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "Sunday"
+      }
+    ]
+  },
+  {
+    "text": "Find colleges offering robotics engineering",
+    "true_entities": [
+      {
+        "start": 25,
+        "end": 44,
+        "label": "COURSE"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Get me garlic naan",
+    "true_entities": [
+      {
+        "start": 7,
+        "end": 18,
+        "label": "PRODUCT"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "PERSON",
+        "value": "garlic naan"
+      }
+    ]
+  },
+  {
+    "text": "How old is Elon Musk?",
+    "true_entities": [
+      {
+        "start": 11,
+        "end": 20,
+        "label": "PERSON"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "PERSON",
+        "value": "Elon Musk"
+      }
+    ]
+  },
+  {
+    "text": "Cancel my flight to Dubai on Sunday",
+    "true_entities": [
+      {
+        "start": 20,
+        "end": 25,
+        "label": "GPE"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "PRODUCT",
+        "value": "Cancel"
+      },
+      {
+        "entity": "GPE",
+        "value": "Dubai"
+      },
+      {
+        "entity": "DATE",
+        "value": "Sunday"
+      }
+    ]
+  },
+  {
+    "text": "I want fried rice",
+    "true_entities": [
+      {
+        "start": 7,
+        "end": 17,
+        "label": "PRODUCT"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Send 15000 rupees to my uncle",
+    "true_entities": [
+      {
+        "start": 5,
+        "end": 20,
+        "label": "MONEY"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "label": "PERSON"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "15000"
+      }
+    ]
+  },
+  {
+    "text": "Show me BTech courses related to AI",
+    "true_entities": [
+      {
+        "start": 5,
+        "end": 10,
+        "label": "COURSE"
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "label": "SUBJECT"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "ORG",
+        "value": "BTech"
+      },
+      {
+        "entity": "GPE",
+        "value": "AI"
+      }
+    ]
+  },
+  {
+    "text": "Book an appointment with Dr. Sharma tomorrow",
+    "true_entities": [
+      {
+        "start": 26,
+        "end": 36,
+        "label": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "PERSON",
+        "value": "Sharma"
+      },
+      {
+        "entity": "DATE",
+        "value": "tomorrow"
+      }
+    ]
+  },
+  {
+    "text": "Reserve a flight to Tokyo next Friday",
+    "true_entities": [
+      {
+        "start": 22,
+        "end": 27,
+        "label": "GPE"
+      },
+      {
+        "start": 28,
+        "end": 39,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "Tokyo"
+      },
+      {
+        "entity": "DATE",
+        "value": "next Friday"
+      }
+    ]
+  },
+  {
+    "text": "Book an appointment with a dermatologist tomorrow",
+    "true_entities": [
+      {
+        "start": 43,
+        "end": 51,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "tomorrow"
+      }
+    ]
+  },
+  {
+    "text": "Book a flight for Germany next Tuesday",
+    "true_entities": [
+      {
+        "start": 21,
+        "end": 28,
+        "label": "GPE"
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "Germany"
+      },
+      {
+        "entity": "DATE",
+        "value": "next Tuesday"
+      }
+    ]
+  },
+  {
+    "text": "Pay my EMI for this month",
+    "true_entities": [],
+    "predicted_entities": [
+      {
+        "entity": "ORG",
+        "value": "EMI"
+      },
+      {
+        "entity": "DATE",
+        "value": "this month"
+      }
+    ]
+  },
+  {
+    "text": "Get me details about MBBS admission",
+    "true_entities": [
+      {
+        "start": 23,
+        "end": 27,
+        "label": "COURSE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "ORG",
+        "value": "MBBS"
+      }
+    ]
+  },
+  {
+    "text": "Who is the president of India?",
+    "true_entities": [
+      {
+        "start": 23,
+        "end": 28,
+        "label": "GPE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "India"
+      }
+    ]
+  },
+  {
+    "text": "Show me beginner-friendly courses in AI",
+    "true_entities": [
+      {
+        "start": 36,
+        "end": 38,
+        "label": "SUBJECT"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "AI"
+      }
+    ]
+  },
+  {
+    "text": "Pay rent of 8000 rupees",
+    "true_entities": [
+      {
+        "start": 11,
+        "end": 23,
+        "label": "MONEY"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "CARDINAL",
+        "value": "8000"
+      }
+    ]
+  },
+  {
+    "text": "Pay my water bill of 600 rupees",
+    "true_entities": [
+      {
+        "start": 20,
+        "end": 32,
+        "label": "MONEY"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "CARDINAL",
+        "value": "600"
+      }
+    ]
+  },
+  {
+    "text": "Reserve a cab to Mysore on Wednesday",
+    "true_entities": [
+      {
+        "start": 18,
+        "end": 24,
+        "label": "GPE"
+      },
+      {
+        "start": 28,
+        "end": 37,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "Wednesday"
+      }
+    ]
+  },
+  {
+    "text": "Find the nearest clinic",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Who won the World Cup in 2019?",
+    "true_entities": [
+      {
+        "start": 24,
+        "end": 28,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "EVENT",
+        "value": "the World Cup"
+      },
+      {
+        "entity": "DATE",
+        "value": "2019"
+      }
+    ]
+  },
+  {
+    "text": "When is Christmas celebrated?",
+    "true_entities": [
+      {
+        "start": 8,
+        "end": 17,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "Christmas"
+      }
+    ]
+  },
+  {
+    "text": "Pay school fee of 15000 rupees",
+    "true_entities": [
+      {
+        "start": 18,
+        "end": 32,
+        "label": "MONEY"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "CARDINAL",
+        "value": "15000"
+      }
+    ]
+  },
+  {
+    "text": "Order coffee from Blue Tokai",
+    "true_entities": [
+      {
+        "start": 6,
+        "end": 12,
+        "label": "PRODUCT"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "ORG"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "ORG",
+        "value": "Blue Tokai"
+      }
+    ]
+  },
+  {
+    "text": "Order a pizza from Domino\u2019s",
+    "true_entities": [
+      {
+        "start": 20,
+        "end": 27,
+        "label": "ORG"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "PERSON",
+        "value": "Domino"
+      }
+    ]
+  },
+  {
+    "text": "Find an orthopedic doctor",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Send money to Arjun",
+    "true_entities": [
+      {
+        "start": 17,
+        "end": 22,
+        "label": "PERSON"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "PERSON",
+        "value": "Arjun"
+      }
+    ]
+  },
+  {
+    "text": "How many countries are in Europe?",
+    "true_entities": [
+      {
+        "start": 27,
+        "end": 33,
+        "label": "GPE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "LOC",
+        "value": "Europe"
+      }
+    ]
+  },
+  {
+    "text": "Get me a cold coffee from Starbucks",
+    "true_entities": [
+      {
+        "start": 10,
+        "end": 21,
+        "label": "PRODUCT"
+      },
+      {
+        "start": 27,
+        "end": 36,
+        "label": "ORG"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "ORG",
+        "value": "Starbucks"
+      }
+    ]
+  },
+  {
+    "text": "Cancel my flight to London on Sunday",
+    "true_entities": [
+      {
+        "start": 20,
+        "end": 26,
+        "label": "GPE"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "PRODUCT",
+        "value": "Cancel"
+      },
+      {
+        "entity": "GPE",
+        "value": "London"
+      },
+      {
+        "entity": "DATE",
+        "value": "Sunday"
+      }
+    ]
+  },
+  {
+    "text": "Show me certification programs for AI and ML",
+    "true_entities": [
+      {
+        "start": 32,
+        "end": 41,
+        "label": "SUBJECT"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "ORG",
+        "value": "AI"
+      },
+      {
+        "entity": "ORG",
+        "value": "ML"
+      }
+    ]
+  },
+  {
+    "text": "Find a gynecologist for consultation",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Find me machine learning courses",
+    "true_entities": [
+      {
+        "start": 11,
+        "end": 27,
+        "label": "SUBJECT"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Get me caramel popcorn",
+    "true_entities": [
+      {
+        "start": 7,
+        "end": 23,
+        "label": "PRODUCT"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Find the nearest pharmacy",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Who invented the telephone?",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Get me chicken noodles",
+    "true_entities": [
+      {
+        "start": 7,
+        "end": 22,
+        "label": "PRODUCT"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Find the nearest eye hospital",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Transfer 2000 rupees to John",
+    "true_entities": [
+      {
+        "start": 9,
+        "end": 21,
+        "label": "MONEY"
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "label": "PERSON"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "2000"
+      },
+      {
+        "entity": "PERSON",
+        "value": "John"
+      }
+    ]
+  },
+  {
+    "text": "Tell me a joke",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Deposit 5000 rupees into my account",
+    "true_entities": [
+      {
+        "start": 8,
+        "end": 20,
+        "label": "MONEY"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "CARDINAL",
+        "value": "5000"
+      }
+    ]
+  },
+  {
+    "text": "Suggest some good courses for artificial intelligence",
+    "true_entities": [
+      {
+        "start": 32,
+        "end": 57,
+        "label": "COURSE"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "I want paneer tikka",
+    "true_entities": [
+      {
+        "start": 7,
+        "end": 19,
+        "label": "PRODUCT"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "I want to travel to Sri Lanka next month",
+    "true_entities": [
+      {
+        "start": 21,
+        "end": 30,
+        "label": "GPE"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "Sri Lanka"
+      },
+      {
+        "entity": "DATE",
+        "value": "next month"
+      }
+    ]
+  },
+  {
+    "text": "Send 500 dollars to my mother",
+    "true_entities": [
+      {
+        "start": 5,
+        "end": 16,
+        "label": "MONEY"
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "label": "PERSON"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "MONEY",
+        "value": "500 dollars"
+      }
+    ]
+  },
+  {
+    "text": "Book a doctor appointment for tomorrow",
+    "true_entities": [
+      {
+        "start": 31,
+        "end": 39,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "tomorrow"
+      }
+    ]
+  },
+  {
+    "text": "I want a consultation with an orthopedist",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Schedule a medical test for tomorrow",
+    "true_entities": [
+      {
+        "start": 31,
+        "end": 39,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "DATE",
+        "value": "tomorrow"
+      }
+    ]
+  },
+  {
+    "text": "Arrange a flight from Berlin to Rome",
+    "true_entities": [
+      {
+        "start": 25,
+        "end": 31,
+        "label": "GPE"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "label": "GPE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "Berlin"
+      },
+      {
+        "entity": "GPE",
+        "value": "Rome"
+      }
+    ]
+  },
+  {
+    "text": "Find a hospital near me",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Order me a flight to Qatar this evening",
+    "true_entities": [
+      {
+        "start": 23,
+        "end": 28,
+        "label": "GPE"
+      },
+      {
+        "start": 29,
+        "end": 41,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "Qatar"
+      },
+      {
+        "entity": "TIME",
+        "value": "this evening"
+      }
+    ]
+  },
+  {
+    "text": "Book my tickets to China for April",
+    "true_entities": [
+      {
+        "start": 20,
+        "end": 25,
+        "label": "GPE"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "China"
+      },
+      {
+        "entity": "DATE",
+        "value": "April"
+      }
+    ]
+  },
+  {
+    "text": "Buy a grilled burger",
+    "true_entities": [
+      {
+        "start": 6,
+        "end": 20,
+        "label": "PRODUCT"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Show me available courses on full stack development",
+    "true_entities": [
+      {
+        "start": 29,
+        "end": 52,
+        "label": "COURSE"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Suggest online degrees for computer engineering",
+    "true_entities": [
+      {
+        "start": 34,
+        "end": 53,
+        "label": "COURSE"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Pay my electricity bill",
+    "true_entities": [],
+    "predicted_entities": []
+  },
+  {
+    "text": "Plan a trip to Italy for next year",
+    "true_entities": [
+      {
+        "start": 16,
+        "end": 21,
+        "label": "GPE"
+      },
+      {
+        "start": 26,
+        "end": 35,
+        "label": "DATE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "GPE",
+        "value": "Italy"
+      },
+      {
+        "entity": "DATE",
+        "value": "next year"
+      }
+    ]
+  },
+  {
+    "text": "Where is the Taj Mahal?",
+    "true_entities": [
+      {
+        "start": 17,
+        "end": 21,
+        "label": "GPE"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "FAC",
+        "value": "the Taj Mahal"
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "intent": {
+    "accuracy": 0.6065573770491803,
+    "precision": 0.4657786885245902,
+    "recall": 0.6065573770491803,
+    "f1": 0.5040423582119946,
+    "labels": [
+      "UNKNOWN",
+      "ask_exam_date",
+      "ask_notes",
+      "ask_room",
+      "ask_schedule",
+      "ask_timetable",
+      "reschedule_class",
+      "update_marks"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+,ask_assignment,ask_attendance,ask_exam_date,ask_notes,ask_timetable
+ask_assignment,6,0,0,0,0
+ask_attendance,0,5,0,1,0
+ask_exam_date,0,0,5,1,0
+ask_notes,0,0,0,6,0
+ask_timetable,0,0,0,0,6

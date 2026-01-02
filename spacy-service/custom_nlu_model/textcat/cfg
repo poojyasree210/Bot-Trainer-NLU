@@ -1,0 +1,13 @@
+{
+  "labels":[
+    "book_travel",
+    "health_query",
+    "general_query",
+    "order_product",
+    "food_order",
+    "education_query",
+    "finance_query"
+  ],
+  "threshold":0.0,
+  "positive_label":null
+}

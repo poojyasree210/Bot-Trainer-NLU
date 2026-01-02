@@ -1,0 +1,2296 @@
+[
+  {
+    "text": "Book a flight to Paris tomorrow",
+    "intent": "book_travel",
+    "entities": [
+      { "start": 16, "end": 21, "label": "GPE" },
+      { "start": 22, "end": 30, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "I need a train ticket to Delhi",
+    "intent": "book_travel",
+    "entities": [
+      { "start": 26, "end": 31, "label": "GPE" }
+    ]
+  },
+  {
+    "text": "Reserve a hotel in Goa for next week",
+    "intent": "book_travel",
+    "entities": [
+      { "start": 19, "end": 22, "label": "GPE" },
+      { "start": 27, "end": 36, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Cancel my flight to London on Sunday",
+    "intent": "book_travel",
+    "entities": [
+      { "start": 20, "end": 26, "label": "GPE" },
+      { "start": 30, "end": 36, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Order a pizza from Domino’s",
+    "intent": "food_order",
+    "entities": [
+      { "start": 20, "end": 27, "label": "ORG" }
+    ]
+  },
+  {
+    "text": "I want to order a burger and fries",
+    "intent": "food_order",
+    "entities": []
+  },
+  {
+    "text": "Can you deliver coffee from Starbucks?",
+    "intent": "food_order",
+    "entities": [
+      { "start": 28, "end": 37, "label": "ORG" }
+    ]
+  },
+  {
+    "text": "Please get me a sandwich from Subway",
+    "intent": "food_order",
+    "entities": [
+      { "start": 29, "end": 35, "label": "ORG" }
+    ]
+  },
+  {
+    "text": "Enroll me in the Data Science course",
+    "intent": "education_query",
+    "entities": [
+      { "start": 15, "end": 29, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "What is the syllabus for Artificial Intelligence?",
+    "intent": "education_query",
+    "entities": [
+      { "start": 25, "end": 50, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Suggest good universities for computer engineering",
+    "intent": "education_query",
+    "entities": [
+      { "start": 33, "end": 53, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Find courses related to cybersecurity",
+    "intent": "education_query",
+    "entities": [
+      { "start": 28, "end": 41, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Pay my electricity bill",
+    "intent": "finance_query",
+    "entities": []
+  },
+  {
+    "text": "Transfer 2000 rupees to John",
+    "intent": "finance_query",
+    "entities": [
+      { "start": 9, "end": 21, "label": "MONEY" },
+      { "start": 25, "end": 29, "label": "PERSON" }
+    ]
+  },
+  {
+    "text": "Check my account balance",
+    "intent": "finance_query",
+    "entities": []
+  },
+  {
+    "text": "Send 500 dollars to my mother",
+    "intent": "finance_query",
+    "entities": [
+      { "start": 5, "end": 16, "label": "MONEY" },
+      { "start": 23, "end": 29, "label": "PERSON" }
+    ]
+  },
+  {
+    "text": "Book a doctor appointment for tomorrow",
+    "intent": "health_query",
+    "entities": [
+      { "start": 31, "end": 39, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Find a hospital near me",
+    "intent": "health_query",
+    "entities": []
+  },
+  {
+    "text": "Schedule a dental checkup next week",
+    "intent": "health_query",
+    "entities": [
+      { "start": 25, "end": 34, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "I need to see a cardiologist",
+    "intent": "health_query",
+    "entities": []
+  },
+  {
+    "text": "Tell me a joke",
+    "intent": "general_query",
+    "entities": []
+  },
+  {
+    "text": "What’s the weather today?",
+    "intent": "general_query",
+    "entities": [
+      { "start": 18, "end": 23, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Who is the president of India?",
+    "intent": "general_query",
+    "entities": [
+      { "start": 23, "end": 28, "label": "GPE" }
+    ]
+  },
+  {
+    "text": "How old is Elon Musk?",
+    "intent": "general_query",
+    "entities": [
+      { "start": 11, "end": 20, "label": "PERSON" }
+    ]
+  },
+  {
+    "text": "I want to order a new laptop",
+    "intent": "order_product",
+    "entities": [
+      { "start": 21, "end": 27, "label": "PRODUCT" }
+    ]
+  },
+  {
+    "text": "Buy me a new iPhone 15",
+    "intent": "order_product",
+    "entities": [
+      { "start": 14, "end": 23, "label": "PRODUCT" }
+    ]
+  },
+  {
+    "text": "Purchase a pair of shoes online",
+    "intent": "order_product",
+    "entities": [
+      { "start": 17, "end": 22, "label": "PRODUCT" }
+    ]
+  },
+  {
+    "text": "Order a smartwatch for me",
+    "intent": "order_product",
+    "entities": [
+      { "start": 8, "end": 18, "label": "PRODUCT" }
+    ]
+  },
+  {
+    "text": "Buy a refrigerator from Samsung",
+    "intent": "order_product",
+    "entities": [
+      { "start": 6, "end": 18, "label": "PRODUCT" },
+      { "start": 25, "end": 32, "label": "ORG" }
+    ]
+  },
+  {
+ "text": "Book a flight to Paris tomorrow",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 16, "end": 21, "label": "GPE" },
+   { "start": 22, "end": 30, "label": "DATE" }
+ ]
+},
+{
+ "text": "Reserve two train tickets to Delhi next Monday",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 29, "end": 34, "label": "GPE" },
+   { "start": 35, "end": 46, "label": "DATE" }
+ ]
+},
+{
+ "text": "I need a bus to Bangalore today",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 17, "end": 26, "label": "GPE" },
+   { "start": 27, "end": 32, "label": "DATE" }
+ ]
+},
+{
+ "text": "Schedule a cab to Chennai this evening",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 25, "label": "GPE" },
+   { "start": 26, "end": 38, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a hotel room in Goa for Friday",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 22, "end": 25, "label": "GPE" },
+   { "start": 30, "end": 36, "label": "DATE" }
+ ]
+},
+{
+ "text": "Get me a flight to London next week",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 21, "end": 27, "label": "GPE" },
+   { "start": 28, "end": 37, "label": "DATE" }
+ ]
+},
+{
+ "text": "Cancel my flight to Dubai on Sunday",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 20, "end": 25, "label": "GPE" },
+   { "start": 29, "end": 35, "label": "DATE" }
+ ]
+},
+{
+ "text": "I want to travel to Canada next month",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 21, "end": 27, "label": "GPE" },
+   { "start": 28, "end": 38, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a taxi from Mumbai to Pune tomorrow morning",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 17, "end": 23, "label": "GPE" },
+   { "start": 27, "end": 31, "label": "GPE" },
+   { "start": 32, "end": 48, "label": "DATE" }
+ ]
+},
+{
+ "text": "I need a ticket to Singapore immediately",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 20, "end": 29, "label": "GPE" }
+ ]
+},
+{
+ "text": "Book a room in New York this weekend",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 26, "label": "GPE" },
+   { "start": 27, "end": 38, "label": "DATE" }
+ ]
+},
+{
+ "text": "Reserve a flight to Tokyo next Friday",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 22, "end": 27, "label": "GPE" },
+   { "start": 28, "end": 39, "label": "DATE" }
+ ]
+},
+{
+ "text": "I want to go to Hyderabad today",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 17, "end": 26, "label": "GPE" },
+   { "start": 27, "end": 32, "label": "DATE" }
+ ]
+},
+{
+ "text": "Please book a bus ticket to Jaipur",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 30, "end": 36, "label": "GPE" }
+ ]
+},
+{
+ "text": "Get me a cab to Kochi at 6 PM",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 23, "label": "GPE" }
+ ]
+},
+{
+ "text": "Arrange a flight from Berlin to Rome",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 25, "end": 31, "label": "GPE" },
+   { "start": 35, "end": 39, "label": "GPE" }
+ ]
+},
+{
+ "text": "I need to reschedule my trip to Malaysia",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 33, "end": 41, "label": "GPE" }
+ ]
+},
+{
+ "text": "Can you book a resort in Maldives",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 26, "end": 34, "label": "GPE" }
+ ]
+},
+{
+ "text": "I want to travel to Sri Lanka next month",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 21, "end": 30, "label": "GPE" },
+   { "start": 31, "end": 41, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a train from Kolkata to Ranchi for Sunday",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 20, "end": 27, "label": "GPE" },
+   { "start": 31, "end": 37, "label": "GPE" },
+   { "start": 43, "end": 49, "label": "DATE" }
+ ]
+},
+{
+ "text": "Reserve a cab to Mysore on Wednesday",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 24, "label": "GPE" },
+   { "start": 28, "end": 37, "label": "DATE" }
+ ]
+},
+{
+ "text": "I want a flight to Thailand tomorrow morning",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 20, "end": 28, "label": "GPE" },
+   { "start": 29, "end": 45, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a bus to Trichy",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 16, "end": 22, "label": "GPE" }
+ ]
+},
+{
+ "text": "Order me a flight to Qatar this evening",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 23, "end": 28, "label": "GPE" },
+   { "start": 29, "end": 41, "label": "DATE" }
+ ]
+},
+{
+ "text": "Reserve a hotel near Agra",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 22, "end": 26, "label": "GPE" }
+ ]
+},
+{
+ "text": "Book a room at Dubai next weekend",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 23, "label": "GPE" },
+   { "start": 24, "end": 36, "label": "DATE" }
+ ]
+},
+{
+ "text": "Get me flight tickets to Kathmandu",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 27, "end": 36, "label": "GPE" }
+ ]
+},
+{
+ "text": "I want to visit Spain in December",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 23, "label": "GPE" },
+   { "start": 27, "end": 35, "label": "DATE" }
+ ]
+},
+{
+ "text": "Plan a trip to Italy for next year",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 16, "end": 21, "label": "GPE" },
+   { "start": 26, "end": 35, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a train seat for Mumbai",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 25, "end": 31, "label": "GPE" }
+ ]
+},
+{
+ "text": "I need to go to Pune this afternoon",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 22, "label": "GPE" },
+   { "start": 23, "end": 36, "label": "DATE" }
+ ]
+},
+{
+ "text": "Schedule my bus to Coimbatore",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 21, "end": 31, "label": "GPE" }
+ ]
+},
+{
+ "text": "Can you book tickets to Nepal",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 25, "end": 30, "label": "GPE" }
+ ]
+},
+{
+ "text": "Get me a cab to Ooty",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 22, "label": "GPE" }
+ ]
+},
+{
+ "text": "Book a flight for Germany next Tuesday",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 21, "end": 28, "label": "GPE" },
+   { "start": 29, "end": 40, "label": "DATE" }
+ ]
+},
+{
+ "text": "Plan a weekend trip to Kerala",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 25, "end": 31, "label": "GPE" }
+ ]
+},
+{
+ "text": "Schedule a flight to Hong Kong",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 22, "end": 30, "label": "GPE" }
+ ]
+},
+{
+ "text": "Arrange a hotel in Jaipur tomorrow night",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 21, "end": 27, "label": "GPE" },
+   { "start": 28, "end": 42, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a bus seat to Vijayawada",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 21, "end": 30, "label": "GPE" }
+ ]
+},
+{
+ "text": "I want a ticket to Chennai this Sunday",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 20, "end": 27, "label": "GPE" },
+   { "start": 28, "end": 39, "label": "DATE" }
+ ]
+},
+{
+ "text": "Reserve a room in Pondicherry",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 20, "end": 31, "label": "GPE" }
+ ]
+},
+{
+ "text": "Please get me a flight to Bangkok",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 27, "end": 34, "label": "GPE" }
+ ]
+},
+{
+ "text": "Book my tickets to China for April",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 20, "end": 25, "label": "GPE" },
+   { "start": 30, "end": 35, "label": "DATE" }
+ ]
+},
+{
+ "text": "Find a hotel in Malaysia next week",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 26, "label": "GPE" },
+   { "start": 27, "end": 36, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a travel package to Switzerland",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 27, "end": 38, "label": "GPE" }
+ ]
+},
+{
+ "text": "Plan my vacation to Australia",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 21, "end": 30, "label": "GPE" }
+ ]
+},
+{
+ "text": "Get me a cab to Tirupati",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 18, "end": 25, "label": "GPE" }
+ ]
+},
+{
+ "text": "I want to go to Saudi Arabia next week",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 17, "end": 29, "label": "GPE" },
+   { "start": 30, "end": 39, "label": "DATE" }
+ ]
+},
+{
+ "text": "Reserve a train ticket for Turkey",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 31, "end": 36, "label": "GPE" }
+ ]
+},
+{
+ "text": "Book a taxi to Colombo",
+ "intent": "book_travel",
+ "entities": [
+   { "start": 16, "end": 23, "label": "GPE" }
+ ]
+},
+{
+  "text": "Order a pizza from Domino’s",
+  "intent": "food_order",
+  "entities": [
+    { "start": 20, "end": 27, "label": "ORG" }
+  ]
+},
+{
+  "text": "I want to order a burger from McDonald's",
+  "intent": "food_order",
+  "entities": [
+    { "start": 21, "end": 27, "label": "PRODUCT" },
+    { "start": 33, "end": 43, "label": "ORG" }
+  ]
+},
+{
+  "text": "Get me a cold coffee from Starbucks",
+  "intent": "food_order",
+  "entities": [
+    { "start": 10, "end": 21, "label": "PRODUCT" },
+    { "start": 27, "end": 36, "label": "ORG" }
+  ]
+},
+{
+  "text": "Order french fries from KFC",
+  "intent": "food_order",
+  "entities": [
+    { "start": 6, "end": 18, "label": "PRODUCT" },
+    { "start": 24, "end": 27, "label": "ORG" }
+  ]
+},
+{
+  "text": "Get me a chocolate shake from Burger King",
+  "intent": "food_order",
+  "entities": [
+    { "start": 10, "end": 25, "label": "PRODUCT" },
+    { "start": 31, "end": 42, "label": "ORG" }
+  ]
+},
+{
+  "text": "Order me a chicken roll from Subway",
+  "intent": "food_order",
+  "entities": [
+    { "start": 11, "end": 23, "label": "PRODUCT" },
+    { "start": 29, "end": 35, "label": "ORG" }
+  ]
+},
+{
+  "text": "I want to order a vanilla ice cream",
+  "intent": "food_order",
+  "entities": [
+    { "start": 21, "end": 39, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Buy me a chicken biryani",
+  "intent": "food_order",
+  "entities": [
+    { "start": 10, "end": 24, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Can you get a donut from Krispy Kreme",
+  "intent": "food_order",
+  "entities": [
+    { "start": 16, "end": 21, "label": "PRODUCT" },
+    { "start": 27, "end": 39, "label": "ORG" }
+  ]
+},
+{
+  "text": "Order a cappuccino from CCD",
+  "intent": "food_order",
+  "entities": [
+    { "start": 8, "end": 18, "label": "PRODUCT" },
+    { "start": 24, "end": 27, "label": "ORG" }
+  ]
+},
+{
+  "text": "Buy a veg sandwich from Cafe Coffee Day",
+  "intent": "food_order",
+  "entities": [
+    { "start": 6, "end": 18, "label": "PRODUCT" },
+    { "start": 24, "end": 40, "label": "ORG" }
+  ]
+},
+{
+  "text": "I want a caramel latte from Starbucks",
+  "intent": "food_order",
+  "entities": [
+    { "start": 8, "end": 21, "label": "PRODUCT" },
+    { "start": 27, "end": 36, "label": "ORG" }
+  ]
+},
+{
+  "text": "Please order me a pepperoni pizza",
+  "intent": "food_order",
+  "entities": [
+    { "start": 17, "end": 31, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Get me masala dosa from Sagar Ratna",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 18, "label": "PRODUCT" },
+    { "start": 24, "end": 34, "label": "ORG" }
+  ]
+},
+{
+  "text": "Order a grilled sandwich",
+  "intent": "food_order",
+  "entities": [
+    { "start": 8, "end": 24, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Buy chicken momos for me",
+  "intent": "food_order",
+  "entities": [
+    { "start": 4, "end": 17, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order a latte from Barista",
+  "intent": "food_order",
+  "entities": [
+    { "start": 8, "end": 13, "label": "PRODUCT" },
+    { "start": 19, "end": 26, "label": "ORG" }
+  ]
+},
+{
+  "text": "Get me hot chocolate from Starbucks",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 20, "label": "PRODUCT" },
+    { "start": 26, "end": 35, "label": "ORG" }
+  ]
+},
+{
+  "text": "Bring me garlic bread from Pizza Hut",
+  "intent": "food_order",
+  "entities": [
+    { "start": 9, "end": 21, "label": "PRODUCT" },
+    { "start": 27, "end": 36, "label": "ORG" }
+  ]
+},
+{
+  "text": "I want fried rice",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 17, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order a smoothie from Boost",
+  "intent": "food_order",
+  "entities": [
+    { "start": 8, "end": 16, "label": "PRODUCT" },
+    { "start": 22, "end": 27, "label": "ORG" }
+  ]
+},
+{
+  "text": "I want to have butter naan",
+  "intent": "food_order",
+  "entities": [
+    { "start": 18, "end": 29, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Get me chicken noodles",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 22, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order a mocha from Cafe Nero",
+  "intent": "food_order",
+  "entities": [
+    { "start": 8, "end": 13, "label": "PRODUCT" },
+    { "start": 19, "end": 28, "label": "ORG" }
+  ]
+},
+{
+  "text": "Buy me a strawberry milkshake",
+  "intent": "food_order",
+  "entities": [
+    { "start": 10, "end": 30, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order tacos from Taco Bell",
+  "intent": "food_order",
+  "entities": [
+    { "start": 6, "end": 11, "label": "PRODUCT" },
+    { "start": 17, "end": 26, "label": "ORG" }
+  ]
+},
+{
+  "text": "Get me honey chilli potatoes",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 29, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order a bowl of pasta",
+  "intent": "food_order",
+  "entities": [
+    { "start": 17, "end": 22, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Buy a brownie from Theobroma",
+  "intent": "food_order",
+  "entities": [
+    { "start": 6, "end": 13, "label": "PRODUCT" },
+    { "start": 19, "end": 28, "label": "ORG" }
+  ]
+},
+{
+  "text": "Order a plate of dumplings",
+  "intent": "food_order",
+  "entities": [
+    { "start": 16, "end": 25, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Get me peri peri chicken",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 23, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order coffee from Blue Tokai",
+  "intent": "food_order",
+  "entities": [
+    { "start": 6, "end": 12, "label": "PRODUCT" },
+    { "start": 18, "end": 28, "label": "ORG" }
+  ]
+},
+{
+  "text": "I want paneer tikka",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 19, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Get me caramel popcorn",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 23, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order biryani from Paradise",
+  "intent": "food_order",
+  "entities": [
+    { "start": 6, "end": 13, "label": "PRODUCT" },
+    { "start": 19, "end": 27, "label": "ORG" }
+  ]
+},
+{
+  "text": "Buy a grilled burger",
+  "intent": "food_order",
+  "entities": [
+    { "start": 6, "end": 20, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order hot tea",
+  "intent": "food_order",
+  "entities": [
+    { "start": 6, "end": 12, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Get me garlic naan",
+  "intent": "food_order",
+  "entities": [
+    { "start": 7, "end": 18, "label": "PRODUCT" }
+  ]
+},
+{
+  "text": "Order a blueberry muffin",
+  "intent": "food_order",
+  "entities": [
+    { "start": 8, "end": 24, "label": "PRODUCT" }
+  ]
+},
+{
+ "text": "I want to learn machine learning",
+ "intent": "education_query",
+ "entities": [
+   { "start": 18, "end": 34, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Suggest some good courses for artificial intelligence",
+ "intent": "education_query",
+ "entities": [
+   { "start": 32, "end": 57, "label": "COURSE" }
+ ]
+},
+{
+ "text": "What are the best colleges for data science?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 32, "end": 44, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Find online classes for cloud computing",
+ "intent": "education_query",
+ "entities": [
+   { "start": 27, "end": 42, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Help me choose a course in cybersecurity",
+ "intent": "education_query",
+ "entities": [
+   { "start": 28, "end": 41, "label": "COURSE" }
+ ]
+},
+{
+ "text": "What is the fee for a Python programming course?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 27, "end": 46, "label": "COURSE" }
+ ]
+},
+{
+ "text": "List the top universities for machine learning",
+ "intent": "education_query",
+ "entities": [
+   { "start": 34, "end": 50, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Show me available courses on full stack development",
+ "intent": "education_query",
+ "entities": [
+   { "start": 29, "end": 52, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Tell me the syllabus for cloud security",
+ "intent": "education_query",
+ "entities": [
+   { "start": 27, "end": 41, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Which colleges offer artificial intelligence degrees?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 22, "end": 47, "label": "COURSE" }
+     ]
+},
+{
+ "text": "Find diploma courses for animation",
+ "intent": "education_query",
+ "entities": [
+   { "start": 26, "end": 35, "label": "COURSE" }
+ ]
+},
+{
+ "text": "What do I need to study robotics?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 23, "end": 31, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Suggest a course for business analytics",
+ "intent": "education_query",
+ "entities": [
+   { "start": 27, "end": 44, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Where can I learn ethical hacking?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 18, "end": 33, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Give me resources for learning blockchain",
+ "intent": "education_query",
+ "entities": [
+   { "start": 29, "end": 39, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Tell me the best certification for cloud architecture",
+ "intent": "education_query",
+ "entities": [
+   { "start": 37, "end": 55, "label": "COURSE" }
+ ]
+},
+{
+ "text": "I want to take a course in web development",
+ "intent": "education_query",
+ "entities": [
+   { "start": 28, "end": 43, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Show me beginner-friendly courses in AI",
+ "intent": "education_query",
+ "entities": [
+   { "start": 36, "end": 38, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "What should I study for data analytics?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 23, "end": 37, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Find colleges offering degree programs in cybersecurity",
+ "intent": "education_query",
+ "entities": [
+   { "start": 41, "end": 54, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Show me advanced Java courses",
+ "intent": "education_query",
+ "entities": [
+   { "start": 15, "end": 19, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "What is the duration of a machine learning course?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 30, "end": 46, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Suggest online degrees for computer engineering",
+ "intent": "education_query",
+ "entities": [
+   { "start": 34, "end": 53, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Where can I learn mobile app development?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 18, "end": 39, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Show me certification programs for AI and ML",
+ "intent": "education_query",
+ "entities": [
+   { "start": 32, "end": 41, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "What degree is required for cloud engineering?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 28, "end": 45, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Find introductory courses in computer science",
+ "intent": "education_query",
+ "entities": [
+   { "start": 31, "end": 47, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Help me choose between AI and data science",
+ "intent": "education_query",
+ "entities": [
+   { "start": 23, "end": 25, "label": "SUBJECT" },
+   { "start": 30, "end": 42, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "What are the best books for machine learning?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 31, "end": 47, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Recommend free courses for Python",
+ "intent": "education_query",
+ "entities": [
+   { "start": 29, "end": 35, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Find colleges offering robotics engineering",
+ "intent": "education_query",
+ "entities": [
+   { "start": 25, "end": 44, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Where can I study deep learning?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 18, "end": 30, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Show me BTech courses related to AI",
+ "intent": "education_query",
+ "entities": [
+   { "start": 5, "end": 10, "label": "COURSE" },
+   { "start": 32, "end": 34, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "I want to pursue a career in data science",
+ "intent": "education_query",
+ "entities": [
+   { "start": 31, "end": 43, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "What skills do I need for cybersecurity?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 27, "end": 40, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "List the top institutions for AI courses",
+ "intent": "education_query",
+ "entities": [
+   { "start": 31, "end": 40, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Help me find a certificate course in cloud computing",
+ "intent": "education_query",
+ "entities": [
+   { "start": 38, "end": 53, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Where to study network security?",
+ "intent": "education_query",
+ "entities": [
+   { "start": 16, "end": 32, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Tell me about computer graphics courses",
+ "intent": "education_query",
+ "entities": [
+   { "start": 16, "end": 33, "label": "COURSE" }
+ ]
+},
+{
+ "text": "Show programs related to artificial intelligence",
+ "intent": "education_query",
+ "entities": [
+   { "start": 29, "end": 54, "label": "SUBJECT" }
+ ]
+},
+{
+ "text": "Transfer 5000 rupees to Akash",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 9, "end": 22, "label": "MONEY" },
+   { "start": 26, "end": 31, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Pay my internet bill today",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 23, "end": 28, "label": "DATE" }
+ ]
+},
+{
+ "text": "Check my savings account balance",
+ "intent": "finance_query",
+ "entities": []
+},
+{
+ "text": "Send 120 dollars to my brother",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 5, "end": 17, "label": "MONEY" },
+   { "start": 25, "end": 32, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Recharge my mobile with 299 rupees",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 26, "end": 37, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Pay my credit card bill",
+ "intent": "finance_query",
+ "entities": []
+},
+{
+ "text": "Make a payment of 800 rupees to Suresh",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 18, "end": 29, "label": "MONEY" },
+   { "start": 33, "end": 39, "label": "PERSON" }
+ ]
+},
+{
+ "text": "What is my account balance?",
+ "intent": "finance_query",
+ "entities": []
+},
+{
+ "text": "I want to deposit 2000 rupees",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 21, "end": 33, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Withdraw 5000 rupees from my account",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 9, "end": 21, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Send 50 dollars to my sister",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 5, "end": 16, "label": "MONEY" },
+   { "start": 24, "end": 30, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Pay 700 rupees electricity bill",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 4, "end": 15, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Transfer 10000 rupees to my father",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 9, "end": 23, "label": "MONEY" },
+   { "start": 31, "end": 37, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Add 400 dollars to my wallet",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 4, "end": 16, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Pay school fee of 15000 rupees",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 18, "end": 32, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Recharge DTH with 300 rupees",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 19, "end": 30, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Send money to Arjun",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 17, "end": 22, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Transfer 250 dollars to my mom",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 9, "end": 20, "label": "MONEY" },
+   { "start": 28, "end": 31, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Pay rent of 8000 rupees",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 11, "end": 23, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Deposit 6000 rupees into my account",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 8, "end": 20, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Recharge my metro card with 100 rupees",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 31, "end": 42, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Send 3000 rupees to Kiran",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 5, "end": 17, "label": "MONEY" },
+   { "start": 21, "end": 26, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Pay my insurance premium today",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 28, "end": 33, "label": "DATE" }
+ ]
+},
+{
+ "text": "Transfer 40 dollars to my cousin",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 9, "end": 20, "label": "MONEY" },
+   { "start": 28, "end": 34, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Check recent transactions",
+ "intent": "finance_query",
+ "entities": []
+},
+{
+ "text": "Pay my water bill of 600 rupees",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 20, "end": 32, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Deposit 75 dollars into savings",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 8, "end": 19, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Send 15000 rupees to my uncle",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 5, "end": 20, "label": "MONEY" },
+   { "start": 28, "end": 33, "label": "PERSON" }
+ ]
+},
+{
+ "text": "Pay maintenance charge of 2000 rupees",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 27, "end": 40, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Transfer 90 dollars immediately",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 9, "end": 20, "label": "MONEY" }
+ ]
+},
+{
+ "text": "Send 500 rupees to Ramesh today",
+ "intent": "finance_query",
+ "entities": [
+   { "start": 5, "end": 16, "label": "MONEY" },
+   { "start": 20, "end": 26, "label": "PERSON" },
+   { "start": 27, "end": 32, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a doctor appointment for tomorrow",
+ "intent": "health_query",
+ "entities": [
+   { "start": 31, "end": 39, "label": "DATE" }
+ ]
+},
+{
+ "text": "Find a hospital near me",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Schedule a dental checkup next week",
+ "intent": "health_query",
+ "entities": [
+   { "start": 25, "end": 34, "label": "DATE" }
+ ]
+},
+{
+ "text": "I need to see a cardiologist",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Book an appointment with a dermatologist tomorrow",
+ "intent": "health_query",
+ "entities": [
+   { "start": 43, "end": 51, "label": "DATE" }
+ ]
+},
+{
+ "text": "Find the nearest clinic",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Schedule a full body checkup next Monday",
+ "intent": "health_query",
+ "entities": [
+   { "start": 32, "end": 43, "label": "DATE" }
+ ]
+},
+{
+ "text": "I need an ENT specialist",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Book a physiotherapy session for Friday",
+ "intent": "health_query",
+ "entities": [
+   { "start": 33, "end": 39, "label": "DATE" }
+ ]
+},
+{
+ "text": "Find a doctor for my back pain",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Get me an appointment with a neurologist",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Schedule a medical test tomorrow morning",
+ "intent": "health_query",
+ "entities": [
+   { "start": 24, "end": 41, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a therapist session next week",
+ "intent": "health_query",
+ "entities": [
+   { "start": 28, "end": 37, "label": "DATE" }
+ ]
+},
+{
+ "text": "I want to consult a surgeon",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Find hospitals near Chennai",
+ "intent": "health_query",
+ "entities": [
+   { "start": 20, "end": 27, "label": "GPE" }
+ ]
+},
+{
+ "text": "Schedule my eye checkup for Tuesday",
+ "intent": "health_query",
+ "entities": [
+   { "start": 31, "end": 38, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book an appointment with a pediatrician",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "I need to visit a gynecologist",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Find a cardiology centre near me",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Schedule my health checkup next month",
+ "intent": "health_query",
+ "entities": [
+   { "start": 27, "end": 37, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book a dentist appointment today",
+ "intent": "health_query",
+ "entities": [
+   { "start": 27, "end": 32, "label": "DATE" }
+ ]
+},
+{
+ "text": "Find emergency care services nearby",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "I need a prescription refill",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Schedule a follow-up appointment on Monday",
+ "intent": "health_query",
+ "entities": [
+   { "start": 36, "end": 42, "label": "DATE" }
+ ]
+},
+{
+ "text": "Book an appointment for blood test",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Find the nearest pharmacy",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Schedule a COVID test for tomorrow",
+ "intent": "health_query",
+ "entities": [
+   { "start": 28, "end": 36, "label": "DATE" }
+ ]
+},
+{
+ "text": "I want a consultation with an orthopedist",
+ "intent": "health_query",
+ "entities": []
+},
+{
+ "text": "Book a vaccination slot for next Friday",
+ "intent": "health_query",
+ "entities": [
+   { "start": 33, "end": 44, "label": "DATE" }
+ ]
+},
+{
+ "text": "Find a general physician nearby",
+ "intent": "health_query",
+ "entities": []
+},
+{
+  "text": "Enroll me in the Data Science course",
+  "intent": "education_query",
+  "entities": [
+    { "start": 15, "end": 29, "label": "COURSE" }
+  ]
+},
+{
+  "text": "What is the syllabus for Artificial Intelligence?",
+  "intent": "education_query",
+  "entities": [
+    { "start": 25, "end": 50, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Suggest good universities for computer engineering",
+  "intent": "education_query",
+  "entities": [
+    { "start": 33, "end": 53, "label": "COURSE" }
+  ]
+},
+{
+  "text": "Find courses related to cybersecurity",
+  "intent": "education_query",
+  "entities": [
+    { "start": 28, "end": 41, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Show me top colleges for mechanical engineering",
+  "intent": "education_query",
+  "entities": [
+    { "start": 27, "end": 48, "label": "COURSE" }
+  ]
+},
+{
+  "text": "List best online courses for psychology",
+  "intent": "education_query",
+  "entities": [
+    { "start": 31, "end": 41, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Find diploma programs in graphic design",
+  "intent": "education_query",
+  "entities": [
+    { "start": 28, "end": 42, "label": "COURSE" }
+  ]
+},
+{
+  "text": "Suggest certifications for cloud computing",
+  "intent": "education_query",
+  "entities": [
+    { "start": 29, "end": 44, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "What are the subjects in MBA?",
+  "intent": "education_query",
+  "entities": [
+    { "start": 22, "end": 25, "label": "COURSE" }
+  ]
+},
+{
+  "text": "I want to study biotechnology",
+  "intent": "education_query",
+  "entities": [
+    { "start": 17, "end": 30, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Find me machine learning courses",
+  "intent": "education_query",
+  "entities": [
+    { "start": 11, "end": 27, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "What are the best data analytics certifications?",
+  "intent": "education_query",
+  "entities": [
+    { "start": 18, "end": 33, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Recommend books for physics",
+  "intent": "education_query",
+  "entities": [
+    { "start": 22, "end": 29, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Show me the syllabus for B.Com",
+  "intent": "education_query",
+  "entities": [
+    { "start": 27, "end": 31, "label": "COURSE" }
+  ]
+},
+{
+  "text": "Help me find scholarships for engineering students",
+  "intent": "education_query",
+  "entities": [
+    { "start": 35, "end": 45, "label": "COURSE" }
+  ]
+},
+{
+  "text": "What courses do I need for digital marketing?",
+  "intent": "education_query",
+  "entities": [
+    { "start": 32, "end": 48, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Get me details about MBBS admission",
+  "intent": "education_query",
+  "entities": [
+    { "start": 23, "end": 27, "label": "COURSE" }
+  ]
+},
+{
+  "text": "I want to learn programming",
+  "intent": "education_query",
+  "entities": [
+    { "start": 17, "end": 28, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "What are the fees for a BBA course?",
+  "intent": "education_query",
+  "entities": [
+    { "start": 27, "end": 30, "label": "COURSE" }
+  ]
+},
+{
+  "text": "Suggest online training for ethical hacking",
+  "intent": "education_query",
+  "entities": [
+    { "start": 31, "end": 45, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Find degree programs in literature",
+  "intent": "education_query",
+  "entities": [
+    { "start": 27, "end": 37, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Give me colleges offering fashion design",
+  "intent": "education_query",
+  "entities": [
+    { "start": 29, "end": 43, "label": "COURSE" }
+  ]
+},
+{
+  "text": "What are the subjects in computer science engineering?",
+  "intent": "education_query",
+  "entities": [
+    { "start": 22, "end": 51, "label": "COURSE" }
+  ]
+},
+{
+  "text": "I want to take a course in UI/UX design",
+  "intent": "education_query",
+  "entities": [
+    { "start": 27, "end": 38, "label": "COURSE" }
+  ]
+},
+{
+  "text": "Find postgraduate programs in mathematics",
+  "intent": "education_query",
+  "entities": [
+    { "start": 32, "end": 43, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "List courses available in software engineering",
+  "intent": "education_query",
+  "entities": [
+    { "start": 30, "end": 49, "label": "COURSE" }
+  ]
+},
+{
+  "text": "Recommend books to learn chemistry",
+  "intent": "education_query",
+  "entities": [
+    { "start": 27, "end": 36, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Show me beginner robotics courses",
+  "intent": "education_query",
+  "entities": [
+    { "start": 17, "end": 25, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "What are the requirements for computer science?",
+  "intent": "education_query",
+  "entities": [
+    { "start": 34, "end": 50, "label": "SUBJECT" }
+  ]
+},
+{
+  "text": "Suggest diploma courses in hotel management",
+  "intent": "education_query",
+  "entities": [
+    { "start": 27, "end": 43, "label": "COURSE" }
+  ]
+},
+{
+  "text": "Pay my electricity bill",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Transfer 2000 rupees to John",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 9, "end": 21, "label": "MONEY" },
+    { "start": 25, "end": 29, "label": "PERSON" }
+  ]
+},
+{
+  "text": "Check my account balance",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Send 500 dollars to my mother",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 5, "end": 16, "label": "MONEY" },
+    { "start": 23, "end": 29, "label": "PERSON" }
+  ]
+},
+{
+  "text": "Pay my water bill online",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Transfer ₹15000 to Rahul immediately",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 9, "end": 15, "label": "MONEY" },
+    { "start": 19, "end": 24, "label": "PERSON" }
+  ]
+},
+{
+  "text": "Recharge my mobile with 299 rupees",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 24, "end": 35, "label": "MONEY" }
+  ]
+},
+{
+  "text": "Pay my DTH bill for this month",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Make a UPI payment of 750 rupees",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 22, "end": 33, "label": "MONEY" }
+  ]
+},
+{
+  "text": "Deposit 5000 rupees into my account",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 8, "end": 20, "label": "MONEY" }
+  ]
+},
+{
+  "text": "Withdraw 1000 rupees from the ATM",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 9, "end": 21, "label": "MONEY" }
+  ]
+},
+{
+  "text": "Send 50 dollars to my sister",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 5, "end": 16, "label": "MONEY" },
+    { "start": 23, "end": 29, "label": "PERSON" }
+  ]
+},
+{
+  "text": "I want to pay my gas bill",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Can you check my loan status?",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Transfer 120 euros to Michael",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 9, "end": 18, "label": "MONEY" },
+    { "start": 22, "end": 29, "label": "PERSON" }
+  ]
+},
+{
+  "text": "Send ₹999 to Priya for dinner",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 5, "end": 10, "label": "MONEY" },
+    { "start": 14, "end": 19, "label": "PERSON" }
+  ]
+},
+{
+  "text": "Recharge my FASTag with 500 rupees",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 27, "end": 38, "label": "MONEY" }
+  ]
+},
+{
+  "text": "Pay 750 rupees to Airtel",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 4, "end": 15, "label": "MONEY" },
+    { "start": 19, "end": 25, "label": "ORG" }
+  ]
+},
+{
+  "text": "Send 40 dollars to my dad",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 5, "end": 15, "label": "MONEY" },
+    { "start": 22, "end": 25, "label": "PERSON" }
+  ]
+},
+{
+  "text": "I want to check my credit score",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Transfer 3000 rupees to Sandeep",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 9, "end": 21, "label": "MONEY" },
+    { "start": 25, "end": 32, "label": "PERSON" }
+  ]
+},
+{
+  "text": "Recharge my phone with ₹199",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 24, "end": 28, "label": "MONEY" }
+  ]
+},
+{
+  "text": "Pay my broadband bill",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Deposit €200 into my savings account",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 8, "end": 12, "label": "MONEY" }
+  ]
+},
+{
+  "text": "Send 25 pounds to Sarah",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 5, "end": 16, "label": "MONEY" },
+    { "start": 20, "end": 25, "label": "PERSON" }
+  ]
+},
+{
+  "text": "Pay my EMI for this month",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Transfer ₹450 to Axis Bank",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 9, "end": 13, "label": "MONEY" },
+    { "start": 17, "end": 26, "label": "ORG" }
+  ]
+},
+{
+  "text": "Send 800 rupees to my cousin",
+  "intent": "finance_query",
+  "entities": [
+    { "start": 5, "end": 16, "label": "MONEY" }
+  ]
+},
+{
+  "text": "Check my wallet balance",
+  "intent": "finance_query",
+  "entities": []
+},
+{
+  "text": "Book a doctor appointment for tomorrow",
+  "intent": "health_query",
+  "entities": [
+    { "start": 31, "end": 39, "label": "DATE" }
+  ]
+},
+{
+  "text": "Find a hospital near me",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Schedule a dental checkup next week",
+  "intent": "health_query",
+  "entities": [
+    { "start": 25, "end": 34, "label": "DATE" }
+  ]
+},
+{
+  "text": "I need to see a cardiologist",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Book an appointment with Dr. Sharma tomorrow",
+  "intent": "health_query",
+  "entities": [
+    { "start": 26, "end": 36, "label": "PERSON" },
+    { "start": 37, "end": 45, "label": "DATE" }
+  ]
+},
+{
+  "text": "Find me a neurologist nearby",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Schedule my health checkup this Sunday",
+  "intent": "health_query",
+  "entities": [
+    { "start": 29, "end": 40, "label": "DATE" }
+  ]
+},
+{
+  "text": "I need a pediatrician for my son",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Book a dental cleaning for Friday",
+  "intent": "health_query",
+  "entities": [
+    { "start": 29, "end": 35, "label": "DATE" }
+  ]
+},
+{
+  "text": "Find the nearest eye hospital",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Schedule an appointment with Dr. Meera",
+  "intent": "health_query",
+  "entities": [
+    { "start": 32, "end": 41, "label": "PERSON" }
+  ]
+},
+{
+  "text": "I want a skin specialist",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Book a physiotherapy session tomorrow morning",
+  "intent": "health_query",
+  "entities": [
+    { "start": 34, "end": 51, "label": "DATE" }
+  ]
+},
+{
+  "text": "Find a general physician near me",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Schedule my appointment next Monday",
+  "intent": "health_query",
+  "entities": [
+    { "start": 26, "end": 37, "label": "DATE" }
+  ]
+},
+{
+  "text": "Get me a doctor for fever",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "I want to consult with Dr. Anita today",
+  "intent": "health_query",
+  "entities": [
+    { "start": 25, "end": 33, "label": "PERSON" },
+    { "start": 34, "end": 39, "label": "DATE" }
+  ]
+},
+{
+  "text": "Find a psychiatrist nearby",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Book a heart specialist appointment",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Schedule urgent care for tonight",
+  "intent": "health_query",
+  "entities": [
+    { "start": 23, "end": 30, "label": "DATE" }
+  ]
+},
+{
+  "text": "Find a clinic that is open now",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "I need to meet Dr. Rahul next week",
+  "intent": "health_query",
+  "entities": [
+    { "start": 18, "end": 27, "label": "PERSON" },
+    { "start": 28, "end": 37, "label": "DATE" }
+  ]
+},
+{
+  "text": "Book my vaccination appointment",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Find a gynecologist for consultation",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Schedule a medical test for tomorrow",
+  "intent": "health_query",
+  "entities": [
+    { "start": 31, "end": 39, "label": "DATE" }
+  ]
+},
+{
+  "text": "Get me an ENT specialist",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Book a blood test for Monday morning",
+  "intent": "health_query",
+  "entities": [
+    { "start": 24, "end": 39, "label": "DATE" }
+  ]
+},
+{
+  "text": "Find an orthopedic doctor",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Schedule a routine checkup tomorrow",
+  "intent": "health_query",
+  "entities": [
+    { "start": 28, "end": 36, "label": "DATE" }
+  ]
+},
+{
+  "text": "I want to consult a dermatologist",
+  "intent": "health_query",
+  "entities": []
+},
+{
+  "text": "Tell me a joke",
+  "intent": "general_query",
+  "entities": []
+},
+{
+  "text": "What’s the weather today?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 18, "end": 23, "label": "DATE" }
+  ]
+},
+{
+  "text": "Who is the president of India?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 23, "end": 28, "label": "GPE" }
+  ]
+},
+{
+  "text": "How old is Elon Musk?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 11, "end": 20, "label": "PERSON" }
+  ]
+},
+{
+  "text": "What time is it right now?",
+  "intent": "general_query",
+  "entities": []
+},
+{
+  "text": "Who founded Microsoft?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 13, "end": 22, "label": "ORG" }
+  ]
+},
+{
+  "text": "How far is the moon from Earth?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 26, "end": 31, "label": "GPE" }
+  ]
+},
+{
+  "text": "Who is the CEO of Google?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 19, "end": 25, "label": "ORG" }
+  ]
+},
+{
+  "text": "When is New Year?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 9, "end": 17, "label": "DATE" }
+  ]
+},
+{
+  "text": "What is the capital of France?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 24, "end": 30, "label": "GPE" }
+  ]
+},
+{
+  "text": "Who won the World Cup in 2019?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 24, "end": 28, "label": "DATE" }
+  ]
+},
+{
+  "text": "Where is the Eiffel Tower located?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 14, "end": 26, "label": "ORG" }
+  ]
+},
+{
+  "text": "Who discovered gravity?",
+  "intent": "general_query",
+  "entities": []
+},
+{
+  "text": "How many countries are in Europe?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 27, "end": 33, "label": "GPE" }
+  ]
+},
+{
+  "text": "What language is spoken in Brazil?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 29, "end": 35, "label": "GPE" }
+  ]
+},
+{
+  "text": "What year did World War II end?",
+  "intent": "general_query",
+  "entities": []
+},
+{
+  "text": "Who invented the telephone?",
+  "intent": "general_query",
+  "entities": []
+},
+{
+  "text": "When is Christmas celebrated?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 8, "end": 17, "label": "DATE" }
+  ]
+},
+{
+  "text": "Who is India’s prime minister?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 7, "end": 12, "label": "GPE" }
+  ]
+},
+{
+  "text": "Where is the Taj Mahal?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 17, "end": 21, "label": "GPE" }
+  ]
+},
+{
+  "text": "What is the tallest mountain?",
+  "intent": "general_query",
+  "entities": []
+},
+{
+  "text": "Who built the pyramids?",
+  "intent": "general_query",
+  "entities": []
+},
+{
+  "text": "Where is Amazon’s headquarters?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 10, "end": 16, "label": "ORG" }
+  ]
+},
+{
+  "text": "What is the population of Tokyo?",
+  "intent": "general_query",
+  "entities": [
+    { "start": 25, "end": 30, "label": "GPE" }
+  ]
+},
+{
+  "text": "How many planets are in the solar system?",
+  "intent": "general_query",
+  "entities": []
+}
+
+]
