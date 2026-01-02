@@ -1,0 +1,15 @@
+{
+  "labels":[
+    "ask_timetable",
+    "ask_room",
+    "ask_syllabus",
+    "ask_attendance",
+    "ask_exam_date",
+    "ask_notes",
+    "ask_faculty_info",
+    "ask_marks",
+    "ask_assignment"
+  ],
+  "threshold":0.0,
+  "positive_label":null
+}

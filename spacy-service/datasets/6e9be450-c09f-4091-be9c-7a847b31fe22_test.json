@@ -1,0 +1,223 @@
+[
+  {
+    "text": "Schedule an exam for CSE150 on March 22nd.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 23, "end": 29, "label": "COURSE" },
+      { "start": 33, "end": 45, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the new assignment for Physics by tomorrow.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 32, "end": 39, "label": "SUBJECT" },
+      { "start": 43, "end": 51, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Please give marks for the CSE210 midterm.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 29, "end": 35, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Create the timetable for the ECE department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 32, "end": 35, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the class for Maths to next Friday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 26, "end": 31, "label": "SUBJECT" },
+      { "start": 35, "end": 47, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Can you schedule a makeup exam for CSE180?",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 39, "end": 45, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Upload assignment 3 for Chemistry.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 29, "end": 38, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give marks to John for the practical exam.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 14, "end": 18, "label": "PERSON" }
+    ]
+  },
+  {
+    "text": "Prepare the timetable for the Mechanical department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 34, "end": 45, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule today's class to 3 PM in Room 204.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 24, "end": 31, "label": "TIME" },
+      { "start": 35, "end": 43, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Set the exam date for DBMS on April 5th.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 26, "end": 30, "label": "SUBJECT" },
+      { "start": 34, "end": 44, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the assignment solution for CSE220.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 38, "end": 44, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Enter marks for Riya in the lab test.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 17, "end": 21, "label": "PERSON" }
+    ]
+  },
+  {
+    "text": "Create a new timetable for the MBA department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 36, "end": 39, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the class from Monday to Wednesday.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 26, "end": 32, "label": "DATE" },
+      { "start": 36, "end": 45, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Plan an exam for Mathematics next month.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 18, "end": 29, "label": "SUBJECT" },
+      { "start": 30, "end": 41, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Please upload the assignment for Biology.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 35, "end": 42, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give marks for the CSE260 project evaluation.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 20, "end": 26, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Build the timetable for Civil Engineering students.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 25, "end": 43, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the morning class to 2 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 31, "end": 36, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Set the exam for CSE330 on May 12th.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 17, "end": 23, "label": "COURSE" },
+      { "start": 27, "end": 36, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload the midterm assignment for Economics.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 38, "end": 47, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Please give marks to Aman for the viva.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 21, "end": 25, "label": "PERSON" }
+    ]
+  },
+  {
+    "text": "Create a new timetable for the Law department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 36, "end": 39, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the class on Tuesday to 10 AM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 25, "end": 32, "label": "DATE" },
+      { "start": 36, "end": 41, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Schedule the final exam for Psychology in June.",
+    "intent": "schedule_exam",
+    "entities": [
+      { "start": 30, "end": 40, "label": "SUBJECT" },
+      { "start": 44, "end": 48, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Upload assignment 4 for Business Analytics.",
+    "intent": "upload_assignment",
+    "entities": [
+      { "start": 29, "end": 47, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Please enter marks for Kavya for the presentation.",
+    "intent": "give_marks",
+    "entities": [
+      { "start": 22, "end": 27, "label": "PERSON" }
+    ]
+  },
+  {
+    "text": "Build the timetable for the Arts department.",
+    "intent": "create_timetable",
+    "entities": [
+      { "start": 31, "end": 35, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Reschedule the class from 9 AM to 11 AM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 25, "end": 29, "label": "TIME" },
+      { "start": 33, "end": 38, "label": "TIME" }
+    ]
+  }
+]

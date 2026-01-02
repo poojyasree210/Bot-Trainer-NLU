@@ -1,0 +1,6 @@
+,create_timetable,give_marks,reschedule_class,schedule_exam,upload_assignment
+create_timetable,6,0,0,0,0
+give_marks,0,6,0,0,0
+reschedule_class,0,0,6,0,0
+schedule_exam,0,0,0,6,0
+upload_assignment,0,0,0,0,6

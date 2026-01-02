@@ -1,0 +1,12 @@
+{
+  "labels":[
+    "ask_exam_date",
+    "ask_notes",
+    "ask_room",
+    "ask_timetable",
+    "reschedule_class",
+    "update_marks"
+  ],
+  "threshold":0.0,
+  "positive_label":null
+}

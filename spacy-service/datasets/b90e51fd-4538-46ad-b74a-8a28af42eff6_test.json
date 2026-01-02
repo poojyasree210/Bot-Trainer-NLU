@@ -1,0 +1,215 @@
+[
+  {
+    "text": "Could you tell me when the CSE110 exam is happening?",
+    "intent": "ask_exam_date",
+    "entities": [
+      { "start": 31, "end": 37, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "I need the lecture notes for Physics, do you have them?",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 34, "end": 41, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "What's my attendance percentage in DBMS?",
+    "intent": "ask_attendance",
+    "entities": [
+      { "start": 37, "end": 41, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Is the assignment for CSE205 due next Monday?",
+    "intent": "ask_assignment",
+    "entities": [
+      { "start": 23, "end": 29, "label": "COURSE" },
+      { "start": 34, "end": 45, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Where can I find the timetable for the IT department?",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 41, "end": 53, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "What day is the Maths test scheduled?",
+    "intent": "ask_exam_date",
+    "entities": [
+      { "start": 17, "end": 22, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Can I get notes for Chemistry?",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 22, "end": 31, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "How many classes have I missed in CSE240?",
+    "intent": "ask_attendance",
+    "entities": [
+      { "start": 38, "end": 44, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Is there any assignment left for Maths this week?",
+    "intent": "ask_assignment",
+    "entities": [
+      { "start": 39, "end": 44, "label": "SUBJECT" },
+      { "start": 45, "end": 55, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Can you share the timetable for first-year CSE students?",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 42, "end": 45, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Do you know the exam date for CSE150?",
+    "intent": "ask_exam_date",
+    "entities": [
+      { "start": 32, "end": 38, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Are the English notes uploaded anywhere?",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 8, "end": 15, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "I want to check my attendance for Operating Systems.",
+    "intent": "ask_attendance",
+    "entities": [
+      { "start": 33, "end": 50, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "What is the deadline for the CSE101 assignment?",
+    "intent": "ask_assignment",
+    "entities": [
+      { "start": 32, "end": 38, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Show me the timetable for ECE department please.",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 28, "end": 31, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "When exactly is the DBMS exam happening?",
+    "intent": "ask_exam_date",
+    "entities": [
+      { "start": 19, "end": 23, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Can you give me notes for Mechanical Engineering?",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 22, "end": 45, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "How much attendance do I have in CSE122?",
+    "intent": "ask_attendance",
+    "entities": [
+      { "start": 33, "end": 39, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "When do we need to submit the assignment for Physics?",
+    "intent": "ask_assignment",
+    "entities": [
+      { "start": 48, "end": 55, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Give me the timetable for the MBA department.",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 33, "end": 36, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "Has the date for the Maths final exam been announced?",
+    "intent": "ask_exam_date",
+    "entities": [
+      { "start": 20, "end": 25, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Where can I get the notes for Biology?",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 29, "end": 36, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Am I short on attendance in CSE180?",
+    "intent": "ask_attendance",
+    "entities": [
+      { "start": 29, "end": 35, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Is the assignment for Data Science due this Friday?",
+    "intent": "ask_assignment",
+    "entities": [
+      { "start": 23, "end": 35, "label": "SUBJECT" },
+      { "start": 41, "end": 52, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Do you have the timetable for Civil Engineering students?",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 31, "end": 49, "label": "DEPARTMENT" }
+    ]
+  },
+  {
+    "text": "When is our exam for CSE260 scheduled?",
+    "intent": "ask_exam_date",
+    "entities": [
+      { "start": 21, "end": 27, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Can you provide notes for Accounts?",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 25, "end": 33, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "I want to check how many lectures I missed in Maths.",
+    "intent": "ask_attendance",
+    "entities": [
+      { "start": 51, "end": 56, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Is any assignment pending for CSE170?",
+    "intent": "ask_assignment",
+    "entities": [
+      { "start": 31, "end": 37, "label": "COURSE" }
+    ]
+  },
+  {
+    "text": "Show me the timetable for Biotechnology department.",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 31, "end": 52, "label": "DEPARTMENT" }
+    ]
+  }
+]

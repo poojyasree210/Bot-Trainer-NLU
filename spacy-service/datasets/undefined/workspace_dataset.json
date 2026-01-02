@@ -1,0 +1,325 @@
+[
+  {
+    "text": "When is our Physics lab exam happening?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 11, "end": 18, "label": "SUBJECT" }]
+  },
+  {
+    "text": "I need yesterday's notes for the Chemistry class.",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 7, "end": 17, "label": "DATE" },
+      { "start": 39, "end": 48, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Is the assignment for Linear Algebra uploaded?",
+    "intent": "ask_notes",
+    "entities": [{ "start": 22, "end": 35, "label": "SUBJECT" }]
+  },
+  {
+    "text": "What is the next exam date for Cybersecurity?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 34, "end": 47, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Update theory marks for Tanvi Raghav in Ethics.",
+    "intent": "update_marks",
+    "entities": [
+      { "start": 22, "end": 34, "label": "PERSON" },
+      { "start": 38, "end": 44, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Set a revised timetable for lab evaluations this Wednesday.",
+    "intent": "reschedule_class",
+    "entities": [{ "start": 42, "end": 51, "label": "DATE" }]
+  },
+  {
+    "text": "Reschedule the late-night Robotics class to room 504.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 22, "end": 30, "label": "SUBJECT" },
+      { "start": 42, "end": 45, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "What time is the CSE department meeting tomorrow?",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 17, "end": 20, "label": "DEPARTMENT" },
+      { "start": 31, "end": 39, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Share the notes for Data Structures from yesterday.",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 19, "end": 34, "label": "SUBJECT" },
+      { "start": 40, "end": 49, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Where is the exam for Operating Systems scheduled?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 23, "end": 40, "label": "SUBJECT" }]
+  },
+
+  {
+    "text": "What is the room for today's Machine Learning class?",
+    "intent": "ask_room",
+    "entities": [
+      { "start": 20, "end": 25, "label": "DATE" },
+      { "start": 33, "end": 49, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Move tomorrow's Python workshop to room 302.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 5, "end": 14, "label": "DATE" },
+      { "start": 16, "end": 22, "label": "SUBJECT" },
+      { "start": 39, "end": 42, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "Upload the notes for Object Oriented Programming.",
+    "intent": "ask_notes",
+    "entities": [{ "start": 20, "end": 48, "label": "SUBJECT" }]
+  },
+  {
+    "text": "When is the evaluation for DBMS happening?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 27, "end": 31, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Update midterm marks for Riya Sharma in Physics.",
+    "intent": "update_marks",
+    "entities": [
+      { "start": 24, "end": 35, "label": "PERSON" },
+      { "start": 39, "end": 46, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Shift the evening Math class to 5 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 18, "end": 22, "label": "SUBJECT" },
+      { "start": 31, "end": 35, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Show me yesterday's notes for Algorithms.",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 7, "end": 17, "label": "DATE" },
+      { "start": 33, "end": 43, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "When is the English department meeting today?",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 12, "end": 19, "label": "DEPARTMENT" },
+      { "start": 36, "end": 41, "label": "DATE" }
+    ]
+  },
+  {
+    "text": "Reschedule the AI class to room 605 at 10 AM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 16, "end": 18, "label": "SUBJECT" },
+      { "start": 26, "end": 29, "label": "ROOM" },
+      { "start": 33, "end": 38, "label": "TIME" }
+    ]
+  },
+
+  {
+    "text": "Post the notes for Cloud Computing.",
+    "intent": "ask_notes",
+    "entities": [{ "start": 19, "end": 35, "label": "SUBJECT" }]
+  },
+  {
+    "text": "When do we have the midterm for Discrete Mathematics?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 33, "end": 53, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Update marks for Arjun Mehta in Chemistry.",
+    "intent": "update_marks",
+    "entities": [
+      { "start": 17, "end": 28, "label": "PERSON" },
+      { "start": 32, "end": 41, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Shift tomorrow's OS class to 11 AM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 6, "end": 15, "label": "DATE" },
+      { "start": 17, "end": 19, "label": "SUBJECT" },
+      { "start": 28, "end": 33, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Where is the classroom for today's AI tutorial?",
+    "intent": "ask_room",
+    "entities": [
+      { "start": 27, "end": 32, "label": "DATE" },
+      { "start": 40, "end": 42, "label": "SUBJECT" }
+    ]
+  },
+
+  {
+    "text": "When is the lab for Microprocessors scheduled?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 20, "end": 36, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Post the notes for Numerical Methods.",
+    "intent": "ask_notes",
+    "entities": [{ "start": 19, "end": 36, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Update attendance for Neha Gupta in English.",
+    "intent": "update_marks",
+    "entities": [
+      { "start": 23, "end": 33, "label": "PERSON" },
+      { "start": 37, "end": 44, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Reschedule the afternoon Chemistry lab to room 210.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 23, "end": 32, "label": "SUBJECT" },
+      { "start": 44, "end": 47, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "When is the next CSE department meeting?",
+    "intent": "ask_timetable",
+    "entities": [{ "start": 16, "end": 19, "label": "DEPARTMENT" }]
+  },
+  {
+    "text": "Give me yesterday's notes for Computer Networks.",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 8, "end": 18, "label": "DATE" },
+      { "start": 33, "end": 49, "label": "SUBJECT" }
+    ]
+  },
+
+  {
+    "text": "Where is the exam for Computer Graphics happening?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 23, "end": 41, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Upload the notes for Software Engineering.",
+    "intent": "ask_notes",
+    "entities": [{ "start": 20, "end": 40, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Update marks for Divya Nair in Biology.",
+    "intent": "update_marks",
+    "entities": [
+      { "start": 17, "end": 27, "label": "PERSON" },
+      { "start": 31, "end": 38, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Move the Physics class tomorrow to room 105.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 9, "end": 16, "label": "SUBJECT" },
+      { "start": 23, "end": 31, "label": "DATE" },
+      { "start": 36, "end": 39, "label": "ROOM" }
+    ]
+  },
+  {
+    "text": "What time is the IT department meeting today?",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 17, "end": 19, "label": "DEPARTMENT" },
+      { "start": 38, "end": 43, "label": "DATE" }
+    ]
+  },
+
+  {
+    "text": "Share today's notes for Operating Systems.",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 6, "end": 12, "label": "DATE" },
+      { "start": 25, "end": 42, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "When is the assessment for Statistics happening?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 28, "end": 38, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Update marks for Sameer Khan in Geography.",
+    "intent": "update_marks",
+    "entities": [
+      { "start": 17, "end": 28, "label": "PERSON" },
+      { "start": 32, "end": 41, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Shift today's Robotics class to 2 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 6, "end": 12, "label": "DATE" },
+      { "start": 14, "end": 22, "label": "SUBJECT" },
+      { "start": 31, "end": 35, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "Where is the room for today's HR department session?",
+    "intent": "ask_room",
+    "entities": [
+      { "start": 27, "end": 32, "label": "DATE" },
+      { "start": 40, "end": 42, "label": "DEPARTMENT" }
+    ]
+  },
+
+  {
+    "text": "When is the presentation for Machine Learning scheduled?",
+    "intent": "ask_exam_date",
+    "entities": [{ "start": 31, "end": 47, "label": "SUBJECT" }]
+  },
+  {
+    "text": "Upload yesterday's notes for Data Science.",
+    "intent": "ask_notes",
+    "entities": [
+      { "start": 7, "end": 17, "label": "DATE" },
+      { "start": 32, "end": 44, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Update marks for Ananya Iyer in Economics.",
+    "intent": "update_marks",
+    "entities": [
+      { "start": 17, "end": 28, "label": "PERSON" },
+      { "start": 32, "end": 41, "label": "SUBJECT" }
+    ]
+  },
+  {
+    "text": "Move the evening Chemistry class to 4 PM.",
+    "intent": "reschedule_class",
+    "entities": [
+      { "start": 17, "end": 26, "label": "SUBJECT" },
+      { "start": 35, "end": 39, "label": "TIME" }
+    ]
+  },
+  {
+    "text": "What time is the ECE department gathering today?",
+    "intent": "ask_timetable",
+    "entities": [
+      { "start": 17, "end": 20, "label": "DEPARTMENT" },
+      { "start": 39, "end": 44, "label": "DATE" }
+    ]
+  }
+]
